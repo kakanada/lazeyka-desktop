@@ -15,7 +15,7 @@
 ## 1. Как скачать
 
 1. Откройте [Releases](https://github.com/kakanada/lazeyka-desktop/releases).
-2. Скачайте `lazeyka-desktop-v01.44.zip` (около 50 МБ: программа + Qt).
+2. Скачайте `lazeyka-desktop-v01.44.zip` (около 19 МБ: программа + Qt, после распаковки ~47 МБ).
 3. Распакуйте **целиком** в отдельный каталог, например `C:\Lazeyka`.
    Внутри — `myproxy.exe`, `myproxy-tun.exe` и DLL; переносить один
    `myproxy.exe` без соседних файлов нельзя.
